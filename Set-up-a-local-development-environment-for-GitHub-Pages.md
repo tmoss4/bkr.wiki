@@ -1,1 +1,2 @@
 See instructions here: https://github.community/t5/Support-Protips/Getting-started-with-GitHub-Pages-Part-3-Local-development-with/ba-p/2292
+* Possible caveat for windows machines: "gem install bundler" (no "$")
