@@ -1,4 +1,5 @@
 Welcome to the Bahamas Knowledge Revolution wiki!
 
 Website Acheivements:
-1. First page of Google results for "All Bahamas Merit Scholarship"
+* First page of Google results for "All Bahamas Merit Scholarship"
+* First page of Google image results for "Bahamas Knowledge Revolution" (third page in all results)
